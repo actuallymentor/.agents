@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monthly Mentor"
+  short_description: "Draft the next Monthly Mentor newsletter"
+  default_prompt: "Use $monthly-mentor to draft the next Monthly Mentor newsletter."
