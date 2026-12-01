@@ -7,6 +7,8 @@ description: Audit or align app and website UI/UX with Mentor's design preferenc
 
 Work through the sections below. Check implementation **and rendered behavior**; a source-code match is not a visual pass.
 
+Your goal is to generate an artifact page where you offer UI and UX improvements. The user will then confirm which they want you to implement. Make sure the artfact page has visual representations of your suggestions.
+
 ## 1. Load the current specification
 
 - [ ] Read project instructions, [visual preferences](../../preferences/visual-design-preferences.md) and [technical preferences](../../preferences/technical-design-preferences.md).

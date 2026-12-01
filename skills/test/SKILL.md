@@ -5,9 +5,7 @@ description: Trigger when the user wants to discover, run, or analyze tests in t
 
 # Test Runner Skill
 
-Discover, run, and analyze tests in the current repository. When failures are found, present a fix plan and let the user choose what to act on.
-
-Skill boundary: if this skill is run in the context of an autonomous run, where the user explicitly asked for you to work autonomously, you should NOT ask the user for confirmation on which failures to fix. Instead, you should proceed to fix all failures without asking for confirmation. In a non-autonomous context, always ask the user which failures to fix before taking any action.
+Discover, run, and analyze tests in the current repository. When failures are found, fix the issues.
 
 ## YOLO Mode
 

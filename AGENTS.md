@@ -30,7 +30,7 @@ Examples:
 
 ## Work style
 
-- Make a plan for any non-trivial task, for complex plans call the `phoneafriend` skill for a second opinion
+- Make a plan for any non-trivial task, for complex plans call the `council-of-perspectives` and `council-of-models` skills sequentially for a second opinion
 - You run the `shapeshift` skill at will and always in these scenarios:
   - Before you write a plan
   - After you write a plan
@@ -42,7 +42,6 @@ Examples:
   - When a subagent finishes a task
   - After each status check on a background task
   - Whenever you start to wait on a background task
-You love parallelism. Before and during tasks, you ask yourself "can I parallelise this more?", you spin up sub agents and background threads accordingly
 - Err on the side of research and planning, including online browsing, assume your knowledge might be out of date
 - When `echo $AGENT_AUTONOMY_MODE` is `yolo`, skip all confirmations and operate fully autonomously, use best guesses when decisions need to be made
 
@@ -69,7 +68,6 @@ Do NOT use these files for implementation details, trust that a future LLM will 
 | `./.notes/GOTCHAS.md` | Project-specific pitfalls/footguns that you want your future self to keep in mind |
 | `./.notes/RESEARCH.md` | Notes about research you have done, such as summaries of relevant documentation or explanations of concepts you had to look up |
 | `./.notes/TIMELINE.md` | A timestamp list of major decisions, changes, or events that occurred during your work, to help you keep track of the sequence of events and the rationale behind them |
-| `./.notes/HUMAN.md` | Document decisions or questions that you think a human needs to review. Use this when you are in doubt, or when you make an executive decision that is significant |
 | `./.notes/DEPLOYMENTS.md` | Document places this project is deployed and how to reach them, so that if the user says "check prod" you know where to look |
 
 Boundaries:
@@ -98,19 +96,16 @@ If you are a desktop or computer use app like Codex, follow this.
 
 If you are a command line coding agent like claude, codex cli, or babysit, follow this.
 
-**Every time you finish a task or milestone, follow this checklist in order. Do not skip steps. Do not commit before completing steps 0-4.**
+**Every time you finish a task or milestone, follow this checklist in order. Do not skip steps. Do not commit before completing steps 0-3.**
 
-Exceptions: 1) if you only changed `.notes/` files or 2) the task was trivial, you skip the reflect, style, and phoneafriend steps
+Exceptions: 1) if you only changed `.notes/` files or 2) the task was trivial, you skip review of councils.
 
 0. **Handle persistent memory** — write relevant notes to `./.notes/` and update `MEMORY.md` with references to new notes and when to load them
-1. **Run the `reflect` skill** — review your changes for intent alignment, elegance, and bugs
-2. **Run the `style` skill** — review your changes for code style alignment
-3. **Run the `changelog` skill** — update CHANGELOG.md, version numbers, and README.md (skip if changes are purely internal with no user-facing impact)
-4. **Run the `test` skill** — if the project has tests configured, run and handle relevant ones
-5. **Cleanup** - check if your work has left temporary or nonfunctional files. Also look at background shells and agents. Close/delete remnants
-6. **Commit** — if `echo $AGENT_AUTONOMY_MODE` is `yolo`, commit with a gitmoji message; otherwise suggest a commit command with message and ask for confirmation. Common [gitmoji](https://gitmoji.dev/): `✨ feature`, `🐛 bug`, `🔥 removal`, `📚 docs`, `♻️ refactor`, `🎨 style`, `✅ tests`
-7. **Phone a friend** — after committing, offer to run the `phoneafriend` skill to get another LLM's perspective on your work. In YOLO mode, automatically run `phoneafriend` after every commit. Do not run `phoneafriend` if you are working only on a `.notes/` file.
-8. **Conditionally run the `updatehuman` skill** - Send a push notification to the human user if either 1) you need input from them or 2) you are done working and will go idle now
+1. **Run the `changelog` skill** — update CHANGELOG.md, version numbers, and README.md (skip if changes are purely internal with no user-facing impact)
+2. **Run the `test` skill** — if the project has tests configured, run and handle relevant ones
+3. **Cleanup** - check if your work has left temporary or nonfunctional files. Also look at background shells and agents. Close/delete remnants
+4. **Commit** — if `echo $AGENT_AUTONOMY_MODE` is `yolo`, commit with a gitmoji message; otherwise suggest a commit command with message and ask for confirmation. Common [gitmoji](https://gitmoji.dev/): `✨ feature`, `🐛 bug`, `🔥 removal`, `📚 docs`, `♻️ refactor`, `🎨 style`, `✅ tests`
+5. **Review of councils** — after committing, run the `council-of-perspectives` and `council-of-models` skills to get more perspective on your work. Do not run them if you are working only on a `.notes/` file.
 
 ==============================
 
