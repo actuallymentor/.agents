@@ -115,6 +115,7 @@ Check for the existence of the `~/.agents/preferences` directory. If it exists, 
 
 | File path | Relevance |
 | --- | --- |
+| `~/.agents/preferences/decision-making-artifacts.md` | When asking for decisions from the user, these preferences apply |
 | `~/.agents/preferences/js-style.md` | When working with Javascript, read and apply relevant style preferences |
 | `~/.agents/preferences/tooling-preferences.md` | When starting a project or deciding on libraries/tools, read and apply relevant tooling preferences |
 | `~/.agents/preferences/visual-design-preferences.md` | When working on UI/UX, read and apply visual and interaction preferences |

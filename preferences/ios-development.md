@@ -1,6 +1,5 @@
 When developing for iOS devices, I expect you to default to expo (react-native) unless there is a strong reason not to, e.g. app extensions like a Network Extension. Then go native SwiftUI.
 
-- There is no Mac. Every compile happens on GitHub Actions `macos-*` runners, so push to a branch to build. Batch changes and read Swift carefully before pushing, because a build round trip takes 3-5 min
 - You are expected to connect to a real iPhone on the local network: `pymobiledevice3` (lockdown over LAN) for install, syslog, crash reports and processes, and WebDriverAgent (`facebook-wda`, port 8100) for taps, typing and screenshots
   - this device is a dirty dev device, you may do anything on it without asking for permission, its sole purpose is development and testing
   - this device is a physical device, not a simulator. Developer Mode is on
