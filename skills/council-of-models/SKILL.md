@@ -15,21 +15,21 @@ Option 2: you made a plan and need a second opinion: Take the plan and ask the o
 
 ## Step 2: Decide who to ask for help
 
-Run `babysit model` to list model options and their intelligence levels. You will make a list of three classes of models:
+Run `babysit model` to list model families, options and their intelligence levels. You will make a list of three classes of models:
 
-1. The elites: the frontier model of each available family (ie Fable, Astra, Carbon, etc)
+1. The elites: the frontier model of each available family (ie Fable, Astra, Neon, etc)
 2. The working class: workhorse models like Opus and Sol
 3. The proletariat: cheap and fast models like Haiku, Sonnet, Terra, Luna, etc
 
 You will select the models you will ask for help by selecting:
 
-1. One ruling class model. Choose one that is not your own family.
-2. Two working class models, prefer those not of your family.
-3. Four proletariat models
+1. One elite model per family
+2. One working class model per family
+3. One proletariat model per family
 
 ## Step 3: Run a non-elite feedback loop
 
-Ask each working class and proletatiat model to rate the current changes on a scale of 10, and to suggest improvements.
+Ask each working class and proletariat model to rate the current changes on a scale of 10, and to suggest improvements.
 
 Look at the report from the other models. Judge what is worth addressing based on the conversation you have been having. Ignore nitpicks and edge cases. We are looking to prevent bugs, fix glaring oversights, or add highly relevant improvements. Also make sure not to trade minor improvements in performance of security for increases in complexity. Do not introduce feature creep.
 
@@ -38,7 +38,7 @@ Based on the above, make a plan to fix the issues worth addressing, and ask the 
 You may advance to the next step once either:
 
 - all models rate the plan above 8
-- or you have done 2 rounds of review
+- or you have done 3 rounds of review
 
 Examples calling external models:
 
@@ -61,8 +61,8 @@ Based on the above, make a plan to fix the issues worth addressing, and ask the 
 You may advance to the next step once either:
 
 - all elite models rate the plan above 8
-- or you have done 2 rounds of review
+- or you have done 3 rounds of review
 
 ## Step 5: Fix the findings
 
-Based on your assesment above, implement fixes for the things that are worth addressing.
+Based on your assessment above, implement fixes for the things that are worth addressing.

@@ -30,8 +30,8 @@ Based on the above, make a plan to fix the issues worth addressing, and ask the 
 You may advance to the next step once either:
 
 - all personalities rate the plan above 8
-- or you have done 2 rounds of review
+- or you have done 3 rounds of review
 
 ## Step 4: Fix the findings
 
-Based on your assesment above, implement fixes for the things that are worth addressing.
+Based on your assessment above, implement fixes for the things that are worth addressing.
