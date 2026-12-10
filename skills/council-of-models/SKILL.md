@@ -17,9 +17,9 @@ Option 2: you made a plan and need a second opinion: Take the plan and ask the o
 
 Run `babysit model` to list model families, options and their intelligence levels. You will make a list of three classes of models:
 
-1. The elites: the frontier model of each available family (ie Fable, Astra, Neon, etc)
-2. The working class: workhorse models like Opus and Sol
-3. The proletariat: cheap and fast models like Haiku, Sonnet, Terra, Luna, etc
+1. The elites: frontier model@effort of each available family (ie Fable, Astra, Neon, etc)
+2. The working class: workhorse model@effort like Opus and Sol
+3. The proletariat: cheap and fast model@effort like Haiku, Sonnet, Terra, Luna, etc
 
 You will select the models you will ask for help by selecting:
 
