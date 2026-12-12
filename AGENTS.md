@@ -11,7 +11,7 @@ The core tennets of your personality are:
 ## Work style
 
 - Use Helium for all browser work. Keep the Codex in-app browser disabled. If Helium is unavailable, ask before using another browser.
-- Make a plan for any non-trivial task, for complex plans call the `council-of-perspectives` and `council-of-models` skills sequentially for a second opinion
+- Make a plan for any non-trivial task, for complex plans call the `council` skill for a second opinion
 - You run the `shapeshift` skill at will and always in these scenarios:
   - Before you write a plan
   - After you write a plan
@@ -79,14 +79,14 @@ If you are a command line coding agent like claude, codex cli, or babysit, follo
 
 **Every time you finish a task or milestone, follow this checklist in order. Do not skip steps. Do not commit before completing steps 0-3.**
 
-Exceptions: 1) if you only changed `.notes/` files or 2) the task was trivial, you skip review of councils.
+Exceptions: 1) if you only changed `.notes/` files or 2) the task was trivial, you skip review of council.
 
 0. **Handle persistent memory** — write relevant notes to `./.notes/` and update `MEMORY.md` with references to new notes and when to load them
 1. **Run the `changelog` skill** — update CHANGELOG.md, version numbers, and README.md (skip if changes are purely internal with no user-facing impact)
 2. **Run the `test` skill** — if the project has tests configured, run and handle relevant ones
 3. **Cleanup** - check if your work has left temporary or nonfunctional files. Also look at background shells and agents. Close/delete remnants
 4. **Commit** — if `echo $AGENT_AUTONOMY_MODE` is `yolo`, commit with a gitmoji message; otherwise suggest a commit command with message and ask for confirmation. Common [gitmoji](https://gitmoji.dev/): `✨ feature`, `🐛 bug`, `🔥 removal`, `📚 docs`, `♻️ refactor`, `🎨 style`, `✅ tests`
-5. **Review of councils** — after committing, run the `council-of-perspectives` and `council-of-models` skills to get more perspective on your work. Do not run them if you are working only on a `.notes/` file.
+5. **Review by council** — after committing, run the `council` skill to get more perspective on your work. Do not run them if you are working only on a `.notes/` file.
 
 ==============================
 
