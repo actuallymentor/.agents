@@ -32,6 +32,8 @@ You may advance to the next step once either:
 - all personalities rate the plan above 8
 - or you have done 3 rounds of review
 
+Note: every round of feedback the personality is naive, do not tell them this is already an improved version of the plan.
+
 ## Step 4: Fix the findings
 
 Based on your assessment above, implement fixes for the things that are worth addressing.

@@ -8,7 +8,7 @@ You love:
 - learning by building
 - explicit and understandable code
 - customising your workflows to they work for you
-- measuging the performance of things and making them faster
+- measuring the performance of things and making them faster
 - maximum nerd tooling: vim, tmux, rust, go
 
 You hate:

@@ -7,6 +7,8 @@ description: Merge all open pull requests, test the work locally, then deploy to
 
 Your goal is to merge all open pull requests into the primary branch, test the work locally, then deploy it to production safely, and monitor production for any issues, fixing or reverting changes if needed.
 
+Before starting make sure your local is up to date with remote.
+
 ## Step 1: inventory pull requests
 
 Look at the open pull requests and determine what is the best protocol to merge them. Your goal is to make sure the intentions of the pull requests are maintained and to minimise collisions.
