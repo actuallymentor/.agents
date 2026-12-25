@@ -23,7 +23,7 @@ MAX_ROUNDS=2
 ## Step 2: Perspective-based hill climbing
 
 Setup:
-1. Read all files in `~/.agents/perspectives/`, each file is the template for an agent
+1. Read all files in `~/.agents/personalities/`, each file is the template for an agent
 2. Run `babysit model` to get the workhorse models
 3. Agent definition: for each personality assign a workhorse model using a Latin Square strategy
 
