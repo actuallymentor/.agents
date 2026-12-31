@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Add `write-like-mentor` skill, routes prose drafting through the `mentor-voice` MCP.
+
 ### Fixed
 
 - Correct JavaScript examples.
